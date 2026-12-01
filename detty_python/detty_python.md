@@ -1,2 +1,0 @@
-
-"detty_python"

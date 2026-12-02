@@ -1,7 +1,7 @@
 
 const prompt = require ("prompt-sync")();
 
-    let text = prompt("Enter a sentence");
+    let text = prompt("Enter a sentence: ");
 
    let upperText = "";
 

@@ -5,21 +5,20 @@ const prompt = require ("prompt-sync")();
 
         while (running) {
 
-            console.log("""
-                    1. Deposit
-                    2. Withdrawal
-                    3. Check balance
-                    4. Exit
-                    Enter your choice:
-                    """);
+            console.log(`1. Deposit
+                           2. Withdrawal
+                           3. Check balance
+                           4. Exit
+                           Enter your choice:
+                           `);
+
 
             let userInput = prompt("Enter any number of your choice");
 
             switch (userInput) {
 
-                case 1 -> { 
-                   console.log("How much would you like to deposit?");
-                    let deposit = sc.nextInt();
+                case "1": { 
+                    let deposit = prompt("How much would you like to deposit?");
 
                     if (deposit > 0) {
                         balance = balance + deposit;
@@ -29,10 +28,10 @@ const prompt = require ("prompt-sync")();
                          console.log("Invalid amount!");
                     }
                 }
+            
 
-                case 2 -> {
-                   console.log("How much would you like to withdraw?");
-                    let withdraw = sc.nextInt();
+                case "2": {                 
+                    let withdraw = prompt("How much would you like to withdraw?");
 
                     if (withdraw <= 0) {
                         console.log("Invalid amount!");
@@ -41,27 +40,25 @@ const prompt = require ("prompt-sync")();
                     } else {
                         balance = balance - withdraw;
                        console.log("Withdrawal successful!");
-                        ("New balance: " + balance);
+                        console.log("New balance: " + balance);
                     }
                 }
 
-                case 3 -> {
-                    console.log("Your current balance is: " + balance);
-                }
+                case "3": console.log("Your current balance is: " + balance);
+                
 
-                case 4 -> {
+                case "4": {
                     console.log("Thank you for using our ATM!");
                     running = false;
                 }
 
-                default -> {
-                   console.log("____________________________");
-                }
+                default: console.log("____________________________");
+                
         }
+     } 
         
-        }
 
-    }
+    
 
 
 
